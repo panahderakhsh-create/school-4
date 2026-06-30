@@ -1,0 +1,166 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Vazirmatn",sans-serif;
+}
+
+body{
+    background:#eef3f8;
+}
+
+/* هدر */
+
+header{
+
+    background:#1565c0;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 40px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+.title{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+.teacher-name{
+
+    font-size:18px;
+
+}
+
+#logout{
+
+    background:#e53935;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+#logout:hover{
+
+    background:#c62828;
+
+}
+
+/* کارت‌ها */
+
+main{
+
+    max-width:1200px;
+
+    margin:40px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:25px;
+
+    padding:20px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 30px rgba(0,0,0,.15);
+
+}
+
+.card{
+
+    font-size:45px;
+
+}
+
+.card h3{
+
+    margin-top:15px;
+
+    color:#1565c0;
+
+}
+
+.card p{
+
+    margin-top:10px;
+
+    color:#666;
+
+    line-height:1.8;
+
+}
+
+/* موبایل */
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+
+gap:15px;
+
+text-align:center;
+
+}
+
+.title{
+
+font-size:22px;
+
+}
+
+.teacher-name{
+
+font-size:16px;
+
+}
+
+}
